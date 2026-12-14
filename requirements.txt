@@ -1,7 +1,8 @@
+﻿@"
+streamlit
 pandas
 scikit-learn
-matplotlib
 joblib
-streamlit
 openpyxl
-requests
+youtube-comment-downloader
+"@ | Out-File -FilePath requirements.txt -Encoding utf8
